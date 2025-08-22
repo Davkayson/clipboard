@@ -616,6 +616,7 @@ footer .social-icons img {
         align-items: center;
         padding: 0 5rem;
         margin: 2rem 0 0 0;
+        gap: 3rem;
     }
 
     .icon-images .sixth-section {
@@ -732,84 +733,80 @@ footer .social-icons img {
     footer {
         background-color: whitesmoke;
         display: flex;
+        justify-content: center;
+        align-items: center;
         gap: 2rem;
         padding: 3rem 5rem;
     }
 
-    footer .footer-logo {
-        width: 2%;
+    .footer {
+        display: flex;
+        gap: 9rem;
+        flex: auto;
     }
 
-    footer .footer-logo img {
-        width: 100%
+    .footer-logo {
+        flex-basis: 30%;
+        margin-left: 7rem;
     }
 
-    .footer ul {
+
+    .main-footer {
+        display: flex;
+        flex-basis: 60%;
+        gap: 7rem;
+    }
+
+    .main-footer ul {
         list-style-type: none;
         display: flex;
-        gap: 0.8rem;
+        gap: 1rem;
+        justify-content: start;
+        align-items: center;
+        white-space: nowrap;
     }
 
-    .first-footer ul {
+    .main-footer .first-footer ul {
         display: flex;
         flex-direction: column;
+        justify-content: start;
+        align-items: start;
     }
 
-    .first-footer ul li a {
+    .main-footer .first-footer ul li a {
         text-decoration: none;
         color: black;
     }
 
-    .first-footer ul li {
-        margin-inline: 15rem;
-    }
-
-    .second-footer ul {
+    .main-footer .second-footer ul {
         display: flex;
         flex-direction: column;
+        justify-content: start;
+        align-items: start;
     }
 
-    .second-footer ul li a {
+    .main-footer .second-footer ul li a {
         text-decoration: none;
         color: black;
     }
 
-    .second-footer ul li {
-        margin-right: 15rem;
-    }
-
-
-    .third-footer ul {
+    .main-footer .third-footer ul {
         display: flex;
         flex-direction: column;
+        justify-content: start;
+        align-items: start;
     }
 
-    .third-footer ul li a {
+    .main-footer .third-footer ul li a {
         text-decoration: none;
         color: black;
-      
     }
 
-    .third-footer ul li {
-        margin-right: 25rem;
-    }
-
-    .footer .social-icons {
+    footer .social-icons {
         display: flex;
-        justify-content: flex-end;
         gap: 2rem;
+        flex-basis: 20%;
     }
-
-    .footer .social-icons {
-        display: flex;
-        justify-content: flex-end;
-    }
-
-
-
-   
-
-    
 
 }
 
